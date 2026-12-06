@@ -10,6 +10,7 @@ mathjax-support = true
 additional-css = ["theme/custom.css"]
 default-theme = "light"
 preferred-dark-theme = "navy"
+site-url = "/dataanalysis/"
 no-section-label = false
 
 [output.html.search]

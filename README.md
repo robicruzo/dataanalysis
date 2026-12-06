@@ -7,6 +7,10 @@ by Michael Bulmer (The University of Queensland, 2024), laid out like
 
 ## Reading it
 
+Online: <https://robicruzo.github.io/dataanalysis/> (rebuilt by GitHub Actions on every push to `main`).
+
+Locally:
+
 ```bash
 mdbook serve --open
 ```
