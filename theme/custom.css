@@ -1,0 +1,52 @@
+/* Figures: centred, scaled to the column, with a caption underneath
+   (same convention as The Rust Programming Language book). */
+main img {
+    display: block;
+    margin: 1.5em auto 0.5em;
+    max-width: 100%;
+    height: auto;
+}
+
+.caption {
+    display: block;
+    text-align: center;
+    font-size: 0.9em;
+    font-style: italic;
+    margin-bottom: 1.5em;
+}
+
+/* The charts are drawn on a transparent background with dark ink;
+   give them a light card so they stay readable in the dark themes. */
+.coal main img,
+.navy main img,
+.ayu main img {
+    background: #fff;
+    padding: 0.5em;
+    border-radius: 4px;
+}
+
+/* Data tables: centre them and keep long ones scrollable on small screens. */
+main table {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Many source tables have no header row; hide the empty header markdown produces. */
+main table thead:not(:has(th:not(:empty))) {
+    display: none;
+}
+
+/* Display maths can be wide; let it scroll instead of overflowing the page. */
+main .MathJax_Display {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* Exercise solution links */
+main p > a[href*="solutions-"]:only-child {
+    font-size: 0.9em;
+}

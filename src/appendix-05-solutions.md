@@ -1,0 +1,28 @@
+# Appendix E: Solutions
+
+Worked solutions to the exercises at the end of each chapter.
+
+- [Chapter 1: Variability](solutions-01.md)
+- [Chapter 2: Designing Studies](solutions-02.md)
+- [Chapter 3: Visualising Distributions](solutions-03.md)
+- [Chapter 4: Quantiles](solutions-04.md)
+- [Chapter 5: Averages](solutions-05.md)
+- [Chapter 6: Visualising Relationships](solutions-06.md)
+- [Chapter 7: Linear Relationships](solutions-07.md)
+- [Chapter 8: Probability](solutions-08.md)
+- [Chapter 9: Conditional Probability](solutions-09.md)
+- [Chapter 10: Expectation](solutions-10.md)
+- [Chapter 11: Discrete Distributions](solutions-11.md)
+- [Chapter 12: The Normal Distribution](solutions-12.md)
+- [Chapter 13: Sampling Distribution of the Mean](solutions-13.md)
+- [Chapter 14: Confidence Intervals](solutions-14.md)
+- [Chapter 15: Decisions](solutions-15.md)
+- [Chapter 16: Comparing Two Means](solutions-16.md)
+- [Chapter 17: Inferences for Proportions](solutions-17.md)
+- [Chapter 18: Inferences for Regression](solutions-18.md)
+- [Chapter 19: Analysis of Variance](solutions-19.md)
+- [Chapter 20: Multiple Comparisons](solutions-20.md)
+- [Chapter 21: Multiple Regression](solutions-21.md)
+- [Chapter 22: Categorical Data](solutions-22.md)
+- [Chapter 23: Logistic Regression](solutions-23.md)
+- [Chapter 24: Nonparametric Methods](solutions-24.md)

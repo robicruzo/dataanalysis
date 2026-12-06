@@ -1,0 +1,16 @@
+[book]
+title = "A Portable Introduction to Data Analysis"
+authors = ["Michael Bulmer"]
+description = "An introductory statistics text by Michael Bulmer (The University of Queensland), reformatted as an mdBook."
+language = "en"
+src = "src"
+
+[output.html]
+mathjax-support = true
+additional-css = ["theme/custom.css"]
+default-theme = "light"
+preferred-dark-theme = "navy"
+no-section-label = false
+
+[output.html.search]
+enable = true
